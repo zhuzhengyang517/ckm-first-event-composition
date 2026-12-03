@@ -52,7 +52,7 @@ stackLM(cc, eps, "C1_", "B8_LM_DS1", "DS1_cause_specific")
 # =====================================================================
 # Snippet 2 - quantitative bias analysis: 15 Se x Sp grid + 600 cluster bootstrap (+ differential grid)
 # Purpose: 15-cell misclassification QBA with 600 cluster bootstraps.
-# Source: scratch_b19/b19_t1_qba.R (MD5 2EF2A5D0897FE02B7129A899F342), whole file lines 1-84.
+# Source: scratch_b19/b19_t1_qba.R (MD5 2EF2A5D0897FE02B7129A857A899F342), whole file lines 1-84.
 # B-19 T1-1/T1-2 QBA (vectorized cluster bootstrap)
 set.seed(20261021)
 MD <- "[input directory omitted]"
